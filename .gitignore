@@ -1,0 +1,10 @@
+# 运行日志
+log.txt
+*.log
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本地运行时生成的备份
+*.bak-*
